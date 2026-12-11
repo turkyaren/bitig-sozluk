@@ -1,0 +1,150 @@
+@import url('https://googleapis.com');
+
+
+:root {
+  /* LIGHT MODE: Dengeli Lavanta / Ametist Moru */
+  --bg-gradient: linear-gradient(135deg, #f6f2fc 0%, #ede6fa 100%);
+  --text-main: #35264c;
+  --text-muted: #766594;
+  --title-color: #5d3a9b;
+  --card-bg: #ffffff;
+  --card-border: #e3d7f7;
+  --form-bg: #fbf9fe;
+  --input-bg: #ffffff;
+  --input-text: #35264c;
+  --purple-btn: #7e57c2;
+  --purple-btn-hover: #6a42b0;
+  --badge-bg: #ede7f6;
+  --badge-text: #512da8;
+  --anlam-bg: #f3eefc;
+  --anlam-border: #d8c8f2;
+  --anlam-text: #4527a0;
+  --edit-btn-bg: #ede7f6;
+  --edit-btn-text: #512da8;
+  --del-btn-bg: #fce4ec;
+  --del-btn-text: #ad1457;
+}
+
+[data-theme="dark"] {
+  /* DARK MODE: Dengeli Gece Moru / Derin Ametist */
+  --bg-gradient: linear-gradient(135deg, #171221 0%, #211930 100%);
+  --text-main: #ede8f5;
+  --text-muted: #a698bd;
+  --title-color: #c5a8f5;
+  --card-bg: #231b33;
+  --card-border: #382c52;
+  --form-bg: #1e172b;
+  --input-bg: #2b213d;
+  --input-text: #f3effa;
+  --purple-btn: #8e68d4;
+  --purple-btn-hover: #7b52c4;
+  --badge-bg: #322647;
+  --badge-text: #d4bff9;
+  --anlam-bg: #2c2240;
+  --anlam-border: #463763;
+  --anlam-text: #e2d4fc;
+  --edit-btn-bg: #34284a;
+  --edit-btn-text: #d1c4e9;
+  --del-btn-bg: #421f31;
+  --del-btn-text: #f48fb1;
+}
+
+body {
+  background: var(--bg-gradient);
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  color: var(--text-main);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.pastel-card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 16px;
+  color: var(--text-main);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.3s ease;
+}
+
+.pastel-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(126, 87, 194, 0.18) !important;
+}
+
+.pastel-form {
+  background-color: var(--form-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 16px;
+  color: var(--text-main);
+  transition: background-color 0.3s ease;
+}
+
+.pastel-form .form-control,
+.pastel-card .form-control,
+.pastel-card .form-select {
+  background-color: var(--input-bg) !important;
+  color: var(--input-text) !important;
+  border-color: var(--card-border) !important;
+}
+
+.pastel-form .form-control::placeholder,
+.pastel-card .form-control::placeholder {
+  color: var(--text-muted) !important;
+  opacity: 0.85 !important;
+}
+
+
+.btn-pastel-purple {
+  background-color: var(--purple-btn);
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+.btn-pastel-purple:hover {
+  background-color: var(--purple-btn-hover);
+  color: #ffffff;
+}
+
+.badge-pastel-blue {
+  background-color: var(--badge-bg);
+  color: var(--badge-text);
+  font-weight: 600;
+}
+
+.anlam-kutusu {
+  background-color: var(--anlam-bg);
+  border: 1px solid var(--anlam-border);
+  color: var(--anlam-text);
+  border-radius: 12px;
+}
+
+.bitig-logo {
+  font-family: 'Fraunces', serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 3.6rem;
+  line-height: 1.4;
+  letter-spacing: 1px;
+  background: linear-gradient(135deg, #6d28d9, #9333ea, #4f46e5);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+  cursor: default;
+}
+
+[data-theme="dark"] .bitig-logo {
+  background: linear-gradient(135deg, #c084fc, #e879f9, #818cf8);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+@media (max-width: 991px) {
+  .row.align-items-start > div {
+    flex: 0 0 100% !important;
+    max-width: 100% !important;
+  }
+}
